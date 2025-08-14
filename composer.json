@@ -1,0 +1,29 @@
+{
+    "name": "zanchi/viacep",
+    "description": "Utilitarios de busca de CEP",
+    "type": "library",
+    "require": {
+      "php": "^7.4",
+      "ext-json": "*",
+      "ext-curl": "*"
+    },
+    "keywords": ["viacep", "cep"],
+    "autoload": {
+      "psr-4": {
+        "Zanchi\\ViaCep\\": "src/"
+      }
+    },
+    "autoload-dev": {
+      "psr-4": {
+        "Zanchi\\ViaCep\\Tests\\": "tests/"
+      }
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Luis Zanchi",
+            "email": "lftzanchi@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
