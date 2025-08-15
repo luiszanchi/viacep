@@ -1,6 +1,6 @@
 {
     "name": "zanchi/viacep",
-    "description": "Utilitarios de busca de CEP",
+    "description": "CEP search Brazilian utilizes",
     "type": "library",
     "require": {
       "php": "^7.4",
